@@ -1,0 +1,37 @@
+#######################################
+# Syntax Coloring Map For NourGrid
+#######################################
+
+#######################################
+# Datatypes (KEYWORD1)
+#######################################
+
+NourGrid	KEYWORD1
+
+#######################################
+# Methods and Functions (KEYWORD2)
+#######################################
+
+setDeviceId	KEYWORD2
+setApiKey	KEYWORD2
+setServerUrl	KEYWORD2
+setInterval	KEYWORD2
+connectWiFi	KEYWORD2
+isWiFiConnected	KEYWORD2
+clearData	KEYWORD2
+addFloat	KEYWORD2
+addInt	KEYWORD2
+addString	KEYWORD2
+addBool	KEYWORD2
+send	KEYWORD2
+update	KEYWORD2
+getBoardType	KEYWORD2
+getLastResponseCode	KEYWORD2
+getUptime	KEYWORD2
+
+#######################################
+# Constants (LITERAL1)
+#######################################
+
+NOURGRID_BOARD	LITERAL1
+NOURGRID_WIFI	LITERAL1
